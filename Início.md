@@ -1,1 +1,0 @@
-Bem-vindo à página de progressos da rede WarZone.
